@@ -13,9 +13,9 @@ By combining decision-aware AutoML, financial digital twins, and historical cris
 
 | Deliverable | Link |
 | :--- | :--- |
-| **Interactive Frontend Prototype** | [Paste Figma Link Here] |
-| **3-Minute Pitch Video** | [Paste YouTube Link Here] |
-| **Pitch Deck / Lean Canvas** | [Paste Google Drive PDF Link Here] |
+| **Interactive Frontend Prototype** | [https://www.figma.com/make/55aGTYpLrYplsSzyPNDkOP/grainetics?p=f&t=7LkFkXg0NwoXRUM3-0&fullscreen=1] |
+| **3-Minute Pitch Video** | [youtube.com/watch?v=KWhXnTm9084&feature=youtu.be] |
+| **Pitch Deck / Lean Canvas** | [https://drive.google.com/drive/u/0/folders/18g6Oi0ZpnaUJDrs7-D3pmpFnM1VMZaKI] |
 
 ---
 
