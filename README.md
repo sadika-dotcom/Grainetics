@@ -1,4 +1,4 @@
-markdown
+
 # Grainetics: Agricultural Intelligence & Decision Support
 
 **Aethermind 2026 National Innovation Challenge**  
@@ -39,23 +39,30 @@ Frontend Interface Showcase
 1. Landing Page
 The entry point for institutional users, clearly defining the value proposition for market intelligence.
 
-<img src="landing%20page.png" width="100%" />
+https://raw.githubusercontent.com/sadika-dotcom/Grainetics/refs/heads/main/landing_page.png
 2. National Overview Dashboard
 The Command Center. Displays high-level metrics, price outlooks, confidence intervals, and market observations for key commodities like onions and rice.
 
-<img src="overview1.png" width="100%" /> <img src="overview2.png" width="100%" />
+https://raw.githubusercontent.com/sadika-dotcom/Grainetics/refs/heads/main/overview1.png
+https://raw.githubusercontent.com/sadika-dotcom/Grainetics/refs/heads/main/overview2.png
+
 3. Geospatial & Market Watch
 Geospatial configuration and a real-time market watch table tracking price movements and alert statuses across different districts.
 
-<img src="overview3.png" width="100%" /> <img src="overview4.png" width="100%" />
+https://raw.githubusercontent.com/sadika-dotcom/Grainetics/refs/heads/main/overview3.png
+https://raw.githubusercontent.com/sadika-dotcom/Grainetics/refs/heads/main/overview4.png
+
 4. Financial Digital Twin (Scenario Planning)
 Analysts use "What-If" controls to simulate disruptions. The system visually compares the financial impact of a Reactive Response versus Advance Procurement versus Regional Redistribution.
 
-<img src="digitaltwin1.png" width="100%" /> <img src="digitaltwin2.png" width="100%" /> <img src="digitaltwin3.png" width="100%" />
+https://raw.githubusercontent.com/sadika-dotcom/Grainetics/refs/heads/main/digitaltwin1.png
+https://raw.githubusercontent.com/sadika-dotcom/Grainetics/refs/heads/main/digitaltwin2.png
+https://raw.githubusercontent.com/sadika-dotcom/Grainetics/refs/heads/main/digitaltwin3.png
+
 5. Decision Matrix & Policy Engine
 The final output. A regional supply ledger demonstrating how domestic transfers reduce the national deficit before resorting to imports, complete with an option to "Generate Official Brief."
 
-<img src="decision%20matrix.png" width="100%" />
+https://raw.githubusercontent.com/sadika-dotcom/Grainetics/refs/heads/main/decision%20matrix.png
 Technical Stack & Integrations
 Layer	Technologies / Data Sources
 Frontend	Figma (Round 1 Mockup), React/Next.js (Planned for Round 3)
