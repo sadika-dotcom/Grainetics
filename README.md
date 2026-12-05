@@ -39,31 +39,32 @@ Frontend Interface Showcase
 1. Landing Page
 The entry point for institutional users, clearly defining the value proposition for market intelligence.
 
-https://landing_page.png/
+![Landing Page](landing_page.png)
 
 2. National Overview Dashboard
 The Command Center. Displays high-level metrics, price outlooks, confidence intervals, and market observations for key commodities like onions and rice.
 
-https://overview1.png/
-https://overview2.png/
+![Overview 1](overview1.png)
+![Overview 2](overview2.png)
+
 
 3. Geospatial & Market Watch
 Geospatial configuration and a real-time market watch table tracking price movements and alert statuses across different districts.
 
-https://overview3.png/
-https://overview4.png/
+![Overview 3](overview3.png)
+![Overview 4](overview4.png)
 
 4. Financial Digital Twin (Scenario Planning)
 Analysts use "What-If" controls to simulate disruptions. The system visually compares the financial impact of a Reactive Response versus Advance Procurement versus Regional Redistribution.
 
-https://digitaltwin1.png/
-https://digitaltwin2.png/
-https://digitaltwin3.png/
+![Digital Twin 1](digitaltwin1.png)
+![Digital Twin 2](digitaltwin2.png)
+![Digital Twin 3](digitaltwin3.png)
 
 5. Decision Matrix & Policy Engine
 The final output. A regional supply ledger demonstrating how domestic transfers reduce the national deficit before resorting to imports, complete with an option to "Generate Official Brief."
 
-https://decision_matrix.png/
+![Decision Matrix](decision_matrix.png)
 
 Technical Stack & Integrations
 Layer	Technologies / Data Sources
