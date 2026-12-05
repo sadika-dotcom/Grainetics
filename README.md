@@ -84,5 +84,4 @@ Sadika Sharif - Team Leader & UI/UX
 
 Meherab Hossain Shafin - Backend & ML Engineer
 
-Ariba Siddiqua  - Business Strategy & Research
-
+Ariba Siddiqua - Business Strategy & Research
