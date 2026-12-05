@@ -1,3 +1,4 @@
+markdown
 # Grainetics: Agricultural Intelligence & Decision Support
 
 **Aethermind 2026 National Innovation Challenge**  
@@ -85,3 +86,4 @@ Sadika Sharif - Team Leader & UI/UX
 Meherab Hossain Shafin - Backend & ML Engineer
 
 Ariba Siddiqua - Business Strategy & Research
+
