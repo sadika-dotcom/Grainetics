@@ -39,33 +39,23 @@ Frontend Interface Showcase
 1. Landing Page
 The entry point for institutional users, clearly defining the value proposition for market intelligence.
 
-![Landing Page](landing_page.png)
-
+<img src="landing%20page.png" width="100%" />
 2. National Overview Dashboard
 The Command Center. Displays high-level metrics, price outlooks, confidence intervals, and market observations for key commodities like onions and rice.
 
-![Overview 1](overview1.png)
-![Overview 2](overview2.png)
-
-
+<img src="overview1.png" width="100%" /> <img src="overview2.png" width="100%" />
 3. Geospatial & Market Watch
 Geospatial configuration and a real-time market watch table tracking price movements and alert statuses across different districts.
 
-![Overview 3](overview3.png)
-![Overview 4](overview4.png)
-
+<img src="overview3.png" width="100%" /> <img src="overview4.png" width="100%" />
 4. Financial Digital Twin (Scenario Planning)
 Analysts use "What-If" controls to simulate disruptions. The system visually compares the financial impact of a Reactive Response versus Advance Procurement versus Regional Redistribution.
 
-![Digital Twin 1](digitaltwin1.png)
-![Digital Twin 2](digitaltwin2.png)
-![Digital Twin 3](digitaltwin3.png)
-
+<img src="digitaltwin1.png" width="100%" /> <img src="digitaltwin2.png" width="100%" /> <img src="digitaltwin3.png" width="100%" />
 5. Decision Matrix & Policy Engine
 The final output. A regional supply ledger demonstrating how domestic transfers reduce the national deficit before resorting to imports, complete with an option to "Generate Official Brief."
 
-![Decision Matrix](decision_matrix.png)
-
+<img src="decision%20matrix.png" width="100%" />
 Technical Stack & Integrations
 Layer	Technologies / Data Sources
 Frontend	Figma (Round 1 Mockup), React/Next.js (Planned for Round 3)
@@ -87,4 +77,3 @@ Sadika Sharif - Team Leader & UI/UX
 Meherab Hossain Shafin - Backend & ML Engineer
 
 Ariba Siddiqua - Business Strategy & Research
-
