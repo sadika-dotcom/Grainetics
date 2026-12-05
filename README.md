@@ -1,4 +1,3 @@
-
 # Grainetics: Agricultural Intelligence & Decision Support
 
 **Aethermind 2026 National Innovation Challenge**  
@@ -39,30 +38,32 @@ Frontend Interface Showcase
 1. Landing Page
 The entry point for institutional users, clearly defining the value proposition for market intelligence.
 
-https://raw.githubusercontent.com/sadika-dotcom/Grainetics/refs/heads/main/landing_page.png
+https://landing_page.png/
+
 2. National Overview Dashboard
 The Command Center. Displays high-level metrics, price outlooks, confidence intervals, and market observations for key commodities like onions and rice.
 
-https://raw.githubusercontent.com/sadika-dotcom/Grainetics/refs/heads/main/overview1.png
-https://raw.githubusercontent.com/sadika-dotcom/Grainetics/refs/heads/main/overview2.png
+https://overview1.png/
+https://overview2.png/
 
 3. Geospatial & Market Watch
 Geospatial configuration and a real-time market watch table tracking price movements and alert statuses across different districts.
 
-https://raw.githubusercontent.com/sadika-dotcom/Grainetics/refs/heads/main/overview3.png
-https://raw.githubusercontent.com/sadika-dotcom/Grainetics/refs/heads/main/overview4.png
+https://overview3.png/
+https://overview4.png/
 
 4. Financial Digital Twin (Scenario Planning)
 Analysts use "What-If" controls to simulate disruptions. The system visually compares the financial impact of a Reactive Response versus Advance Procurement versus Regional Redistribution.
 
-https://raw.githubusercontent.com/sadika-dotcom/Grainetics/refs/heads/main/digitaltwin1.png
-https://raw.githubusercontent.com/sadika-dotcom/Grainetics/refs/heads/main/digitaltwin2.png
-https://raw.githubusercontent.com/sadika-dotcom/Grainetics/refs/heads/main/digitaltwin3.png
+https://digitaltwin1.png/
+https://digitaltwin2.png/
+https://digitaltwin3.png/
 
 5. Decision Matrix & Policy Engine
 The final output. A regional supply ledger demonstrating how domestic transfers reduce the national deficit before resorting to imports, complete with an option to "Generate Official Brief."
 
-https://raw.githubusercontent.com/sadika-dotcom/Grainetics/refs/heads/main/decision%20matrix.png
+https://decision_matrix.png/
+
 Technical Stack & Integrations
 Layer	Technologies / Data Sources
 Frontend	Figma (Round 1 Mockup), React/Next.js (Planned for Round 3)
@@ -84,3 +85,5 @@ Sadika Sharif - Team Leader & UI/UX
 Meherab Hossain Shafin - Backend & ML Engineer
 
 Ariba Siddiqua - Business Strategy & Research
+
+Built for the Aethermind 2026 National Innovation Challenge.
